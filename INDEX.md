@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-11-30 — Rwanda DQA 2026 — Stage check re-added: record stage vs pulse-check interview stage (KE/RW); dictionary updated → [link](Rwanda%20DQA%202026/2026-11-30.md)
 - 2026-11-30 — Rwanda DQA 2026 — 43 Data Dictionary rows for the DQI (index, bands, 7 dimensions, 28 checks, limitations) → [link](Rwanda%20DQA%202026/2026-11-30.md)
 - 2026-11-30 — Rwanda DQA 2026 — Removed stage-valid DQI check (stage fixed per client); 80% band + colours confirmed → [link](Rwanda%20DQA%202026/2026-11-30.md)
 - 2026-11-30 — Rwanda DQA 2026 — DQI section moved to top of Executive page; stage-valid + employee/sales/status logic replace ID/phone checks → [link](Rwanda%20DQA%202026/2026-11-30.md)
