@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-11-30 — Ethiopia Growth Tracker 2026 — 'All goals' Idea-Stage reasons chart + button; Goal column; DAX synced to shared pbix → [link](Ethiopia%20Growth%20Tracker%202026/2026-11-30.md)
 - 2026-11-30 — Kenya Growth Tracker 2026 — Fixed El Niño rain-disruption table (added rains_disrupt_* flags to Dax Table) → [link](Kenya%20Growth%20Tracker%202026/2026-11-30.md)
 - 2026-11-30 — Ethiopia Growth Tracker 2026 — Fixed El Niño rain-disruption table (added rains_disrupt_* flags to Dax Table) → [link](Ethiopia%20Growth%20Tracker%202026/2026-11-30.md)
 - 2026-11-30 — Ethiopia Growth Tracker 2026 — Built Kenya pages in Ethiopia PBIP (Visit 4 EB targets, El Niño, Pulse Check hidden, journey recap columns) → [link](Ethiopia%20Growth%20Tracker%202026/2026-11-30.md)
