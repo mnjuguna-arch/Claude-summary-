@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-11-30 — Rwanda DQA 2026 — Removed stage-valid DQI check (stage fixed per client); 80% band + colours confirmed → [link](Rwanda%20DQA%202026/2026-11-30.md)
 - 2026-11-30 — Rwanda DQA 2026 — DQI section moved to top of Executive page; stage-valid + employee/sales/status logic replace ID/phone checks → [link](Rwanda%20DQA%202026/2026-11-30.md)
 - 2026-11-30 — Rwanda DQA 2026 — Data Quality Index (7 SOP dimensions, 27 checks) section added to Executive DQA Overview → [link](Rwanda%20DQA%202026/2026-11-30.md)
 - 2026-11-30 — Ethiopia Growth Tracker 2026 — 'All goals' Idea-Stage reasons chart + button; Goal column; DAX synced to shared pbix → [link](Ethiopia%20Growth%20Tracker%202026/2026-11-30.md)
