@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-11-30 — Ethiopia Growth Tracker 2026 — Built Kenya pages in Ethiopia PBIP (Visit 4 EB targets, El Niño, Pulse Check hidden, journey recap columns) → [link](Ethiopia%20Growth%20Tracker%202026/2026-11-30.md)
 - 2026-11-30 — Ethiopia Growth Tracker 2026 — Ported all Kenya GT DAX (19 calc cols, Dax Table +47 cols, 4 tables, 81 measures) into live Ethiopia model → [link](Ethiopia%20Growth%20Tracker%202026/2026-11-30.md)
 - 2026-11-26 — Rwanda DQA 2026 — Added 'Pulse Check Link' table linking pulse-check back-checks to original Rwanda/Kenya entries → [link](Rwanda%20DQA%202026/2026-11-26.md)
 - 2026-11-26 — General — Power BI modeling MCP: added --accepteula arg + PBI_MODELING_MCP_ACCEPT_EULA=true env → [link](General/2026-11-26.md)
