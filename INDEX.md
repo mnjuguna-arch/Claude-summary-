@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-12-01 — Training Attendance Tracker — Studied the model (evaluation EB/IS tables) and the 2026 Training Evaluation CSVs; listed measure bugs → [link](Training%20Attendance%20Tracker/2026-12-01.md)
 - 2026-11-30 — Rwanda DQA 2026 — DQI work saved and verified on disk (58 DQ measures, 233 dictionary rows); end-of-day state and rebuild steps → [link](Rwanda%20DQA%202026/2026-11-30.md)
 - 2026-11-30 — Rwanda DQA 2026 — Stage check re-added: record stage vs pulse-check interview stage (KE/RW); dictionary updated → [link](Rwanda%20DQA%202026/2026-11-30.md)
 - 2026-11-30 — Rwanda DQA 2026 — 43 Data Dictionary rows for the DQI (index, bands, 7 dimensions, 28 checks, limitations) → [link](Rwanda%20DQA%202026/2026-11-30.md)
