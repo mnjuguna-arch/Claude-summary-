@@ -70,7 +70,7 @@ LY_NAME = {"Generating_viable_biz_idea":"Generating viable biz idea","Identify_b
 PEER_NAME = {  # existing measure names (mixed casing kept)
  "Generating_viable_biz_idea":["peer_confident Generating viable biz idea IS"],
  "Identify_biz_start_up_needs":["peer_confident Identify biz start up needs IS"],
- "Starting_saving":["peer_confident Starting saving IS","Peer confident Starting saving IS"],
+ "Starting_saving":["Peer confident Starting saving IS"],
  "Develop_business_plan":["Peer confident Develop business plan IS"],
  "Develop_investment_plan":["Peer confident Develop investment plan IS"],
  "Opening_a_bank_account":["Peer confident Opening a bank account IS"],

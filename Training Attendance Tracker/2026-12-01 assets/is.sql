@@ -54,7 +54,7 @@ SELECT
     multiIf(isNull(tis.`investment_compliance_diversion_rating`), NULL, tis.`investment_compliance_diversion_rating` >= 4, 1, 0) AS `investment_compliance_diversion_rating`,
     multiIf(isNull(tis.`saving_culture_benefits_rating`), NULL, tis.`saving_culture_benefits_rating` >= 4, 1, 0) AS `saving_culture_benefits_rating`,
     multiIf(isNull(tis.`failure_perception_definition_correct`), NULL, tis.`failure_perception_definition_correct` = '1', 1, 0) AS `failure_perception_definition_correct`,
-    multiIf(isNull(tis.`past_hurts_growth_perspective_correct`), NULL, tis.`past_hurts_growth_perspective_correct` = '1', 1, 0) AS `past_hurts_growth_perspective_correct`,
+    multiIf(isNull(tis.`past_hurts_growth_perspective_correct`), NULL, tis.`past_hurts_growth_perspective_correct` = '0', 1, 0) AS `past_hurts_growth_perspective_correct`,
     tis.`prior_market_entry_training` AS `prior_market_entry_training`,
     multiIf(isNull(tis.`past_failure_learning_ability_rating`), NULL, tis.`past_failure_learning_ability_rating` >= 4, 1, 0) AS `past_failure_learning_ability_rating`,
     multiIf(isNull(tis.`past_failure_hurts_release_ability_rating`), NULL, tis.`past_failure_hurts_release_ability_rating` >= 4, 1, 0) AS `past_failure_hurts_release_ability_rating`,

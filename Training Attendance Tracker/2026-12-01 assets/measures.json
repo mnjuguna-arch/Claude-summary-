@@ -993,14 +993,6 @@
  },
  {
   "table": "training_evaluation_IS",
-  "name": "peer_confident Starting saving IS",
-  "expression": "VAR _answered =\n    CALCULATE ( COUNTROWS ( training_evaluation_IS ), NOT ISBLANK ( training_evaluation_IS[peer_confident_areas_Starting_saving] ) )\nVAR _positive =\n    CALCULATE ( COUNTROWS ( training_evaluation_IS ), training_evaluation_IS[peer_confident_areas_Starting_saving] = 1 )\nRETURN\n    DIVIDE ( _positive + 0, _answered )",
-  "format": "0%;-0%;0%",
-  "description": "% of respondents with rating 4-5 / correct answer on peer_confident_areas_Starting_saving, out of those who answered it.",
-  "column": "peer_confident_areas_Starting_saving"
- },
- {
-  "table": "training_evaluation_IS",
   "name": "Peer confident Starting saving IS",
   "expression": "VAR _answered =\n    CALCULATE ( COUNTROWS ( training_evaluation_IS ), NOT ISBLANK ( training_evaluation_IS[peer_confident_areas_Starting_saving] ) )\nVAR _positive =\n    CALCULATE ( COUNTROWS ( training_evaluation_IS ), training_evaluation_IS[peer_confident_areas_Starting_saving] = 1 )\nRETURN\n    DIVIDE ( _positive + 0, _answered )",
   "format": "0%;-0%;0%",

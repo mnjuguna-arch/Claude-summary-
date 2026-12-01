@@ -57,7 +57,7 @@ SELECT
     teb.`bmc_training_feedback_comments` AS `bmc_training_feedback_comments`,
     teb.`bmc_howrelevant_topic` AS `bmc_howrelevant_topic`,
     multiIf(isNull(teb.`failure_perception_definition_correct`), NULL, teb.`failure_perception_definition_correct` = '1', 1, 0) AS `failure_perception_definition_correct`,
-    multiIf(isNull(teb.`past_hurts_growth_perspective_correct`), NULL, teb.`past_hurts_growth_perspective_correct` = '1', 1, 0) AS `past_hurts_growth_perspective_correct`,
+    multiIf(isNull(teb.`past_hurts_growth_perspective_correct`), NULL, teb.`past_hurts_growth_perspective_correct` = '0', 1, 0) AS `past_hurts_growth_perspective_correct`,
     teb.`prior_sales_market_training` AS `prior_sales_market_training`,
     multiIf(isNull(teb.`sales_market_is_buyer_seller_connection`), NULL, teb.`sales_market_is_buyer_seller_connection` = true, 1, 0) AS `sales_market_is_buyer_seller_connection`,
     multiIf(isNull(teb.`sales_market_is_agri_business_service`), NULL, teb.`sales_market_is_agri_business_service` = false, 1, 0) AS `sales_market_is_agri_business_service`,
