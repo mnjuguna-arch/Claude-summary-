@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-12-03 — Rwanda DQA 2026 — Brand colours/fonts on the DQA Issue Tracker page → [link](Rwanda%20DQA%202026/2026-12-03.md)
 - 2026-12-03 — Rwanda DQA 2026 — Fix Google Sheet navigation step in 'DQA Issue Log' → [link](Rwanda%20DQA%202026/2026-12-03.md)
 - 2026-12-03 — Rwanda DQA 2026 — DQA Issue Tracker (Google Sheet feedback loop, 201 issues) + weekly refresh measures → [link](Rwanda%20DQA%202026/2026-12-03.md)
 - 2026-12-03 — Rwanda DQA 2026 — New DQA Investment (DD rejection verification, DQA_AF4) page + 38 INV measures; reason confirmed 66.8% vs 95%, 19 Critical → [link](Rwanda%20DQA%202026/2026-12-03.md)
