@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-12-03 — Rwanda DQA 2026 — Fix duplicate KEY in DQA Investments (dedupe on load) → [link](Rwanda%20DQA%202026/2026-12-03.md)
 - 2026-12-03 — General — Created user-level subagent inkomoko-mel-assistant (daily MEL/Power BI assistant) → [link](General/2026-12-03.md)
 - 2026-12-03 — Rwanda DQA 2026 — Inkomoko brand theme (colours + fonts) on all report pages → [link](Rwanda%20DQA%202026/2026-12-03.md)
 - 2026-12-03 — Rwanda DQA 2026 — Brand colours/fonts on the DQA Issue Tracker page → [link](Rwanda%20DQA%202026/2026-12-03.md)
