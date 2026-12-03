@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-12-03 — Training Attendance Tracker — Listed evaluation variables with answers missing from the ClickHouse load → [link](Training%20Attendance%20Tracker/2026-12-03.md)
 - 2026-12-01 — Training Attendance Tracker — Past-hurts key flipped to "false = correct"; duplicate [peer_confident Starting saving IS] deleted → [link](Training%20Attendance%20Tracker/2026-12-01.md)
 - 2026-12-01 — Training Attendance Tracker — Fixed evaluation Knowledge/Rating measures (answered-based denominators, NULL-preserving SQL); CSV vs PBIX comparison; ClickHouse load gaps listed → [link](Training%20Attendance%20Tracker/2026-12-01.md)
 - 2026-12-01 — Training Attendance Tracker — Studied the model (evaluation EB/IS tables) and the 2026 Training Evaluation CSVs; listed measure bugs → [link](Training%20Attendance%20Tracker/2026-12-01.md)
