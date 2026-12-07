@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-12-07 — Training Attendance Tracker — CSV vs ClickHouse check of past_hurts_growth_perspective_correct: values match; Kenya EB answers NULL in ClickHouse from 3 Nov, IS ~45–53% lost → [link](Training%20Attendance%20Tracker/2026-12-07.md)
 - 2026-12-07 — South Sudan Growth Tracker 2026 — Ported Kenya GT DAX (19 calc cols, 11 tables, 88 measures) from Kenya PBIP; SS adaptations kept; baseline unchanged → [link](South%20Sudan%20Growth%20Tracker%202026/2026-12-07.md)
 - 2026-12-07 — Ethiopia Growth Tracker 2026 — Re-synced against Kenya GT: already up to date with Kenya PBIP; open Kenya .pbix (19 Nov) is stale; 3 format strings → [link](Ethiopia%20Growth%20Tracker%202026/2026-12-07.md)
 - 2026-12-07 — Rwanda DQA 2026 — Diagnosed duplicate KEY load error in 'DQA Investments'; hardened dedupe M written (not yet applied) → [link](Rwanda%20DQA%202026/2026-12-07.md)
