@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-12-07 — South Sudan Growth Tracker 2026 — Ported Kenya GT DAX (19 calc cols, 11 tables, 88 measures) from Kenya PBIP; SS adaptations kept; baseline unchanged → [link](South%20Sudan%20Growth%20Tracker%202026/2026-12-07.md)
 - 2026-12-07 — Ethiopia Growth Tracker 2026 — Re-synced against Kenya GT: already up to date with Kenya PBIP; open Kenya .pbix (19 Nov) is stale; 3 format strings → [link](Ethiopia%20Growth%20Tracker%202026/2026-12-07.md)
 - 2026-12-07 — Rwanda DQA 2026 — Diagnosed duplicate KEY load error in 'DQA Investments'; hardened dedupe M written (not yet applied) → [link](Rwanda%20DQA%202026/2026-12-07.md)
 - 2026-12-07 — General — Installed .NET SDK 10.0.404, PowerShell 7.7.0, VS Code C# extension → [link](General/2026-12-07.md)
