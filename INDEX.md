@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-12-08 — Training Attendance Tracker — Rwanda IS: 42 variables lose answers in ClickHouse (BP 100%, M2 agency 54%, peer ~52%, M1 agency 31%); gap files for the data team → [link](Training%20Attendance%20Tracker/2026-12-08.md)
 - 2026-12-08 — Training Attendance Tracker — Refreshed evaluation tables; past-hurts EB 36.1% (Kenya 57.5%) = ClickHouse; "Letting go…" measure was not saved → [link](Training%20Attendance%20Tracker/2026-12-08.md)
 - 2026-12-08 — Training Attendance Tracker — Fresh CSV vs ClickHouse re-check of past_hurts: Kenya EB/IS load fixed (EB ~36%), Rwanda IS still ~55% lost and shifting; PBIX needs refresh → [link](Training%20Attendance%20Tracker/2026-12-08.md)
 - 2026-12-07 — Training Attendance Tracker — Re-created [Letting go of past hurts makes space for new beliefs] measure (23.4%, = the (False) measure) → [link](Training%20Attendance%20Tracker/2026-12-07.md)
