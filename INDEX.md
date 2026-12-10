@@ -2,6 +2,7 @@
 
 Newest first. Each topic folder holds one file per day (`YYYY-MM-DD.md`) with timestamped entries.
 
+- 2026-12-10 — Training Attendance Tracker — Full CSV comparison (PBIX + record-level vs ClickHouse): all loaded values match; EB 0 lost; Kenya IS fixed except BP & "-"/"." options; Rwanda IS ~45% and Ethiopia IS M1 50% still lost → [link](Training%20Attendance%20Tracker/2026-12-10.md)
 - 2026-12-09 — Rwanda DQA 2026 — Pulse-check comparison: blank vs 0 now counts as a Match (77 values; info gaps 10.0%→5.9%, DQI 87.8%→88.0%) → [link](Rwanda%20DQA%202026/2026-12-09.md)
 - 2026-12-08 — Rwanda DQA 2026 — Applied officer/30-day patch to DQA Investment page (KPI card, officer rating table, slicer, cases column) → [link](Rwanda%20DQA%202026/2026-12-08.md)
 - 2026-12-08 — Rwanda DQA 2026 — DQA Investment: 30-day rule (96% within 30 days) + per-Investment-Officer SOP ratings live in model; page patch script ready (run after save/close) → [link](Rwanda%20DQA%202026/2026-12-08.md)
